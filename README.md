@@ -1,3 +1,11 @@
+# Assistant RAG hors ligne sur des articles scientifiques
+
+Assistant de questions-réponses qui s'appuie sur un corpus d'articles scientifiques (détection de falsification d'images et de deepfakes) et fonctionne entièrement en local : aucune donnée ne quitte la machine.
+
+**Chaîne :** extraction du texte des PDF (pypdf), découpage en chunks limités en tokens, plongements `all-MiniLM-L6-v2` (Sentence Transformers), base vectorielle ChromaDB, modèle de langage local `qwen2.5:3b` via Ollama.
+
+**Objectif :** des réponses qui citent leurs sources, et une évaluation mesurée de chaque étape plutôt qu'au jugé.
+
 ## Évaluation de la recherche (module 4)
 
 ### Jeu d'évaluation
