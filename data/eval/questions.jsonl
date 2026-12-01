@@ -1,0 +1,10 @@
+{"question": "How does TruFor detect image forgeries?", "reponses": [{"source": "2212.10957v3.pdf", "pages": [1, 3]}]}
+{"question": "Why do deep networks fail to generalize to new manipulation datasets?", "reponses": [{"source": "2112.08935v3.pdf", "pages": [2]}]}
+{"question": "Which datasets are used to evaluate deepfake detection?", "reponses": [{"source": "2212.05667v1.pdf", "pages": [9]}]}
+{"question": "What are the three typical kinds of image edits that forensic tools try to detect?", "reponses": [{"source": "2112.08935v3.pdf", "pages": [1]}, {"source": "2402.02089v1.pdf", "pages": [9]}]}
+{"question": "How robust are manipulation detectors when an altered picture is captured again with a screen capture tool?", "reponses": [{"source": "2112.08935v3.pdf", "pages": [11]}]}
+{"question": "How does TruFor learn its camera noise fingerprint without labeled fake images?", "reponses": [{"source": "2212.10957v3.pdf", "pages": [1, 4]}]}
+{"question": "Is there a tampering dataset built to test robustness to images shared on social media?", "reponses": [{"source": "2212.05667v1.pdf", "pages": [4]}]}
+{"question": "What distinguishes spreading false content on purpose from spreading it unintentionally?", "reponses": [{"source": "2402.02089v1.pdf", "pages": [1]}]}
+{"question": "What is the goal of anti-forensic methods applied to videos?", "reponses": [{"source": "2402.02089v1.pdf", "pages": [27]}]}
+{"question": "How have the generative techniques behind deepfakes evolved over time?", "reponses": [{"source": "2403.17881v5.pdf", "pages": [1, 2]}]}
