@@ -9,6 +9,7 @@ from pathlib import Path
 
 from pypdf import PdfReader
 from transformers import AutoTokenizer
+from src.rag.filtrage import couper_references
 
 DOSSIER_PDF = Path("data/raw")
 FICHIER_SORTIE = Path("data/processed/chunks.jsonl")
@@ -74,8 +75,10 @@ def main():
         for chemin in sorted(DOSSIER_PDF.glob("*.pdf")):
             lecteur = PdfReader(chemin)
             nb_morceaux = 0
-            for num_page, page in enumerate(lecteur.pages, start=1):
-                texte = nettoyer(page.extract_text() or "")
+            textes_bruts = [page.extract_text() or "" for page in lecteur.pages]
+            textes_bruts = couper_references(textes_bruts)  # retire la bibliographie
+            for num_page, texte_brut in enumerate(textes_bruts, start=1):
+                texte = nettoyer(texte_brut)
                 if len(texte) < 50:  # page vide ou composée uniquement d'images
                     continue
                 for i, morceau in enumerate(decouper(texte, TAILLE_CHUNK, CHEVAUCHEMENT)):
